@@ -1,5 +1,7 @@
 # Aetheris
 
+https://aetheris-landing.netlify.app/
+
 Aetheris is a Next.js 15 app that generates enterprise energy strategy proposals with the Gemini API. The frontend submits a consultation form to a server-side route, which keeps the Gemini API key private and returns a structured proposal for the UI to render.
 
 ## Local development
